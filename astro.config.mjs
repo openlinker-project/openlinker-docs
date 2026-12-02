@@ -108,6 +108,7 @@ export default defineConfig({
             { label: 'Sales documents', slug: 'user-guide/sales-documents' },
             { label: 'Listings', slug: 'user-guide/listings' },
             { label: 'Orders', slug: 'user-guide/orders' },
+            { label: 'Pack bench', slug: 'user-guide/pack-bench' },
             { label: 'Analytics', slug: 'user-guide/analytics' },
             { label: 'Diagnostics', slug: 'user-guide/diagnostics' },
             {

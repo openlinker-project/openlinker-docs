@@ -89,6 +89,7 @@ const SOURCES = [
   { src: 'docs/user-guide/04b-sales-documents.md', slug: 'user-guide/sales-documents' },
   { src: 'docs/user-guide/05-listings.md', slug: 'user-guide/listings' },
   { src: 'docs/user-guide/06-orders.md', slug: 'user-guide/orders' },
+  { src: 'docs/user-guide/10-pack-bench.md', slug: 'user-guide/pack-bench' },
   { src: 'docs/user-guide/07-analytics.md', slug: 'user-guide/analytics' },
   { src: 'docs/user-guide/08-diagnostics.md', slug: 'user-guide/diagnostics' },
   { src: 'docs/user-guide/09-settings-and-admin.md', slug: 'user-guide/settings-and-admin' },
