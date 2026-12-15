@@ -103,6 +103,7 @@ export default defineConfig({
             { label: 'Overview', slug: 'user-guide/overview' },
             { label: 'Connecting a platform', slug: 'user-guide/connecting-a-platform' },
             { label: 'Catalog & inventory', slug: 'user-guide/catalog-and-inventory' },
+            { label: 'Bundles', slug: 'user-guide/bundles' },
             { label: 'Invoices', slug: 'user-guide/invoices' },
             { label: 'Fiscal receipts', slug: 'user-guide/fiscal-receipts' },
             { label: 'Sales documents', slug: 'user-guide/sales-documents' },
