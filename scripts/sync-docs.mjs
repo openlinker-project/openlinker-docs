@@ -83,12 +83,22 @@ const SOURCES = [
   // User guide
   { src: 'docs/user-guide/01-overview.md', slug: 'user-guide/overview' },
   { src: 'docs/user-guide/02-connecting-a-platform.md', slug: 'user-guide/connecting-a-platform' },
+  { src: 'docs/user-guide/02a-amazon.md', slug: 'user-guide/amazon' },
+  { src: 'docs/user-guide/02b-shopify.md', slug: 'user-guide/shopify' },
+  { src: 'docs/user-guide/02c-shoper.md', slug: 'user-guide/shoper' },
   { src: 'docs/user-guide/03-catalog-and-inventory.md', slug: 'user-guide/catalog-and-inventory' },
   { src: 'docs/user-guide/04-invoices.md', slug: 'user-guide/invoices' },
   { src: 'docs/user-guide/04a-fiscal-receipts.md', slug: 'user-guide/fiscal-receipts' },
   { src: 'docs/user-guide/04b-sales-documents.md', slug: 'user-guide/sales-documents' },
   { src: 'docs/user-guide/05-listings.md', slug: 'user-guide/listings' },
   { src: 'docs/user-guide/06-orders.md', slug: 'user-guide/orders' },
+  {
+    src: 'docs/user-guide/06a-buyer-emails.md',
+    slug: 'user-guide/buyer-emails',
+    // The lead sentence runs into a table and ends with a colon.
+    description:
+      "Set up the emails OpenLinker sends to buyers: when each one goes out, which channels allow it, and how to turn it on.",
+  },
   { src: 'docs/user-guide/10-pack-bench.md', slug: 'user-guide/pack-bench' },
   { src: 'docs/user-guide/07-analytics.md', slug: 'user-guide/analytics' },
   { src: 'docs/user-guide/08-diagnostics.md', slug: 'user-guide/diagnostics' },

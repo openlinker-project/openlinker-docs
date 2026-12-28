@@ -101,13 +101,22 @@ export default defineConfig({
           label: 'User guide',
           items: [
             { label: 'Overview', slug: 'user-guide/overview' },
-            { label: 'Connecting a platform', slug: 'user-guide/connecting-a-platform' },
+            {
+              label: 'Connecting a platform',
+              items: [
+                { label: 'Overview', slug: 'user-guide/connecting-a-platform' },
+                { label: 'Amazon', slug: 'user-guide/amazon' },
+                { label: 'Shopify', slug: 'user-guide/shopify' },
+                { label: 'Shoper', slug: 'user-guide/shoper' },
+              ],
+            },
             { label: 'Catalog & inventory', slug: 'user-guide/catalog-and-inventory' },
             { label: 'Invoices', slug: 'user-guide/invoices' },
             { label: 'Fiscal receipts', slug: 'user-guide/fiscal-receipts' },
             { label: 'Sales documents', slug: 'user-guide/sales-documents' },
             { label: 'Listings', slug: 'user-guide/listings' },
             { label: 'Orders', slug: 'user-guide/orders' },
+            { label: 'Buyer emails', slug: 'user-guide/buyer-emails' },
             { label: 'Pack bench', slug: 'user-guide/pack-bench' },
             { label: 'Analytics', slug: 'user-guide/analytics' },
             { label: 'Diagnostics', slug: 'user-guide/diagnostics' },
